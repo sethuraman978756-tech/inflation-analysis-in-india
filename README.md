@@ -42,7 +42,26 @@ Official Government of India economic statistics will be used.
 In Progress
 
 9. Author
+10. Economic Interpretation
 
+The inflation analysis from 2020 to 2025 shows changes in India's price levels.
+
+- 2020: Inflation was 6.6%.
+- 2021: Inflation decreased to 5.1%.
+- 2022: Inflation increased to 6.7%, the highest during the study period.
+- 2023: Inflation decreased to 5.6%.
+- 2024: Inflation further declined to 5.0%.
+- 2025: Inflation dropped to 2.4%.
+
+Key Findings
+
+- Average Inflation: 5.23%
+- Maximum Inflation: 6.7% (2022)
+- Minimum Inflation: 2.4% (2025)
+
+Economic Impact
+
+High inflation reduces the purchasing power of consumers and increases the cost of living. Lower inflation helps improve price stability and supports economic stability.
 SETHURAMAN
 M.A. Economics
 KMGIPSR
