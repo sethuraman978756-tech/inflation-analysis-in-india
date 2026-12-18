@@ -62,6 +62,15 @@ Key Findings
 Economic Impact
 
 High inflation reduces the purchasing power of consumers and increases the cost of living. Lower inflation helps improve price stability and supports economic stability.
+11. Conclusion
+
+This project analyses inflation trends in India from 2020 to 2025 using Google Sheets.
+
+The study found that inflation was highest in 2022 at 6.7% and lowest in 2025 at 2.4%. The average inflation rate during the study period was approximately 5.23%.
+
+This project helped develop basic skills in economic data analysis, statistical calculations, data comparison and graphical representation.
+
+Overall, the study provides a basic understanding of inflation trends in the Indian economy.
 SETHURAMAN
 M.A. Economics
 KMGIPSR
