@@ -71,6 +71,13 @@ The study found that inflation was highest in 2022 at 6.7% and lowest in 2025 at
 This project helped develop basic skills in economic data analysis, statistical calculations, data comparison and graphical representation.
 
 Overall, the study provides a basic understanding of inflation trends in the Indian economy.
+12. References
+
+1. World Bank – World Development Indicators.
+2. Data Indicator: Inflation, consumer prices (annual %) – India.
+3. Indicator Code: FP.CPI.TOTL.ZG.
+4. Study Period: 2020–2025.
+5. Data Source: World Bank.
 SETHURAMAN
 M.A. Economics
 KMGIPSR
